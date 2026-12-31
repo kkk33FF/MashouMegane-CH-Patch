@@ -2,7 +2,7 @@
 
 AI 译文 V1.0
 
-下载 [魔性眼镜_正式汉化补丁_V1.0.rar](/kkk33FF/MashouMegane-CH-Patch/releases/tag/V1.0#release-assets)，完整解压到原版游戏目录，运行「安装汉化.exe」。
+下载 [魔性眼镜_正式汉化补丁_V1.0.rar](https://github.com/kkk33FF/MashouMegane-CH-Patch/releases/tag/V1.0#release-assets)，完整解压到原版游戏目录，运行「安装汉化.exe」。
 
 ## 声明
 
