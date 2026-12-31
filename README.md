@@ -1,8 +1,8 @@
 # 魔性眼镜 简体中文补丁
 
-没有生煎包 制作 · AI 译文 V1.0
+AI 译文 V1.0
 
-V1.0 附件发布后，请从 [Releases](/kkk33FF/MashouMegane-CH-Patch/releases) 下载 `魔性眼镜_正式汉化补丁_V1.0.rar`，完整解压到原版游戏目录，运行「安装汉化.exe」。
+下载 [魔性眼镜_正式汉化补丁_V1.0.rar](/kkk33FF/MashouMegane-CH-Patch/releases/tag/V1.0#release-assets)，完整解压到原版游戏目录，运行「安装汉化.exe」。
 
 ## 声明
 
